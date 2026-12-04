@@ -23,7 +23,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     if ($con->query($sql) === true) {
         echo "<script>alert('Your Massege Submitted!');</script>";
-        header("Location: index.php");
         exit();
     } else {
         echo "Error: " . $sql . "<br>" . $con->error;

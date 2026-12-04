@@ -283,7 +283,12 @@ header{
     padding:60px 8%;
     text-align:center;
 }
-
+#adopt{
+    text-decoration:none;
+    color:rgb(231, 57, 98);
+    font-size:17px;
+    font-weight:bold;
+}
 .process h2{
     font-size:40px;
     color:#ff4081;

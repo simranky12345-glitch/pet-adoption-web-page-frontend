@@ -140,13 +140,11 @@ topBtn.onclick = () => {
     });
 
 };
-
 setTimeout(() => {
 
     alert("🐾 Welcome to PetAdopt! Find your perfect companion today ❤️");
 
 }, 1200);
-
 
 document.querySelectorAll("button").forEach(btn => {
 

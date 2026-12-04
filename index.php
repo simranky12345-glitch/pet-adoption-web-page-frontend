@@ -209,7 +209,7 @@
 
                 <p>Golden Retriever • 2 Years</p>
 
-                <button>Adopt Me ❤️</button>
+                <button><a href="#contact" id="adopt">Adopt Me ❤️</a></button>
 
             </div>
 
@@ -221,7 +221,7 @@
 
                 <p>Persian Cat • 1 Year</p>
 
-                <button>Adopt Me ❤️</button>
+                <button><a href="#contact" id="adopt">Adopt Me ❤️</a></button>
 
             </div>
 
@@ -233,7 +233,7 @@
 
                 <p>Parrot • 3 Years</p>
 
-                <button>Adopt Me ❤️</button>
+                <button><a href="#contact" id="adopt">Adopt Me ❤️</a></button>
 
             </div>
 
@@ -297,7 +297,7 @@
 
         <h2>Contact Us</h2>
 
-        <form action="contact.php" method="POST">
+        <form action="contact.php" method="POST" id="contact">
 
             <input type="text" name="name" placeholder="Your Name">
 
